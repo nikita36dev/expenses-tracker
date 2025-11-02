@@ -1,0 +1,34 @@
+.budget-progress {
+  margin-bottom: 1rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: var(--bg-tertiary);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-success), var(--color-success));
+  border-radius: 4px;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.budget-progress.warning .progress-fill {
+  background: linear-gradient(90deg, var(--color-warning), var(--color-warning));
+}
+
+.budget-progress.exceeded .progress-fill {
+  background: linear-gradient(90deg, var(--color-danger), var(--color-danger));
+}
+
+.progress-text {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--text-tertiary);
+  text-align: right;
+}
